@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field
 from embeddings import MODEL, add_passages, drop_collection, get_store
 from ingest import extract_rows
 
-CHAT_MODEL = "qwen3.5:4b"
+CHAT_MODEL = "qwen3.5:2b"
 DB_PATH = "index.db"
 MAX_BYTES = 25 * 1024 * 1024
 MAX_PAGES = 500
