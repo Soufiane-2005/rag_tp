@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local index data (rebuilt by indexing a PDF)
+chroma/
+index.db
+index.db-*
+
+# PDFs (share the source link in the README instead)
+*.pdf
+
+# Secrets and local config
+.env
+
+# Streamlit local config
+.streamlit/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
